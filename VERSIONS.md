@@ -1,5 +1,6 @@
 | Date | Version | Size | Source URL |
 |------|---------|------|------------|
+| 2026-12-03 23:16 UTC | **158.0.8127.282** | 231MB | https://pplx-browser-binaries.a0adf9b772aecba4fa8883581f3c9180.r2.cloudflarestorage.com/158.0.8127.282/comet_latest_intel_system.exe |
 | 2026-12-02 19:41 UTC | **157.0.8103.368** | 229MB | https://pplx-browser-binaries.a0adf9b772aecba4fa8883581f3c9180.r2.cloudflarestorage.com/157.0.8103.368/comet_latest_intel_system.exe |
 | 2026-12-01 13:42 UTC | **157.0.8103.368** | 229MB | https://pplx-browser-binaries.a0adf9b772aecba4fa8883581f3c9180.r2.cloudflarestorage.com/157.0.8103.368/comet_latest_intel_system.exe |
 | 2026-11-30 05:43 UTC | **157.0.8103.368** | 229MB | https://pplx-browser-binaries.a0adf9b772aecba4fa8883581f3c9180.r2.cloudflarestorage.com/157.0.8103.368/comet_latest_intel_system.exe |
